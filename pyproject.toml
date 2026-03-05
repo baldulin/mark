@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mark"
+description = "Parser librry"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+dynamic = ["version"]
+dependencies = []
+authors = [
+	{name = "baldulin", email = "baldulin@systemli.org"},
+]
+maintainers = [
+	{name = "baldulin", email = "baldulin@systemli.org"},
+]
+
+[tool.hatch.version]
+path = "src/mark/__init__.py"
